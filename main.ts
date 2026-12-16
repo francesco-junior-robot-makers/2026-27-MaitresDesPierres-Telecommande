@@ -1,7 +1,4 @@
-/**
- * Code de la Télécommande
- */
-led.enable(false)
-basic.forever(function () {
-    pins.digitalWritePin(DigitalPin.P16, 0)
+input.onButtonPressed(Button.A, function () {
+    radio.sendString("allumer")
 })
+radio.setGroup(24)
